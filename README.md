@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Este repositorio ha sido archivado y migrado.**
+> El proyecto ahora vive con su historial completo dentro del monorepo [`LauroGuspar/toolbox`](https://github.com/LauroGuspar/toolbox) en la carpeta [`backup-apps/`](https://github.com/LauroGuspar/toolbox/tree/main/backup-apps).
+> Todas las futuras actualizaciones e instalación unificada (`./install.sh`) se realizan desde allá.
+
 # 📦 Asistente de Respaldo y Restauración Portátil Multi-SO
 
 Este conjunto de scripts interactivos en Bash y Python Curses permite realizar respaldos limpios y restaurar de forma selectiva software y configuraciones. Está diseñado para soportar múltiples familias de sistemas operativos:
